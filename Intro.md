@@ -1,6 +1,6 @@
 # 1.INTRODUCTION-TO-GROUP.
 ## 1.1 THIS IS GROUP G-11
-# Staff Incharge: Vijay Rayar
+# Staff Incharge: Prof. Vijay Rayar
 
 ### Table 1: Details of group members 
 |SL.NO|NAME OF TEAM MEMBERS|BRANCH|ADDRESS|HOBBIES|PHOTO|
